@@ -77,16 +77,16 @@ p{
 
 .img-nos{
   display: flex;
-  width: 90%;
+  width: 70%;
   height: 35rem;
   box-sizing: border-box;
-  margin: 2rem 3rem;
-
+  margin: 2rem 12.5rem;
 }
+
 
 #Nossa-Equipe{
   transform: scaleX(-1);
-  border: 2px solid #105A93;
+  border: .3rem solid #105A93;
   border-radius: 1rem;
 }
 
