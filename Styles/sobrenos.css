@@ -77,10 +77,14 @@ p{
 
 .img-nos{
   display: flex;
-  padding: 1% 7%;
+  padding: 1rem 9rem; 
   width: 100%;
   box-sizing: border-box;
   margin: 2rem 0rem;
+}
+
+#Nossa-Equipe{
+  transform: scaleX(-1);
 }
 
 .icons-3{
